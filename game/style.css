@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #07131f; }
+body { display: grid; place-items: center; font-family: "Trebuchet MS", Verdana, sans-serif; }
+#stage { position: relative; width: min(100vw, 177.78vh); }
+#sky { display: block; width: 100%; height: auto; background: #f2a65a; box-shadow: 0 18px 60px rgba(0,0,0,.55); }
+#hint { position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%); color: rgba(255,244,214,.82); font-size: 12px; letter-spacing: .04em; text-shadow: 0 1px 3px #000; white-space: nowrap; pointer-events: none; }
+@media (max-width: 760px) { #hint { display: none; } }
